@@ -3,6 +3,15 @@
     <channel>
         <title>Mondo</title>
         <item>
+            <title>0.9.16</title>
+            <pubDate>Wed, 09 Dec 2026 17:58:29 -0700</pubDate>
+            <sparkle:version>572</sparkle:version>
+            <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/jasoncwarner/mondo-releases/main/Mond-0.9.16.zip" length="11300228" type="application/octet-stream" sparkle:edSignature="9xoYuXOW70YtEsURtYXAXEFXSXHxotr4IJkKauEuu7goyulog5hKv0qQjf9aLyBi5v5mrujI90DWrnQzgowsDQ=="/>
+        </item>
+        <item>
             <title>0.9.15</title>
             <pubDate>Sat, 05 Dec 2026 15:15:55 -0700</pubDate>
             <sparkle:version>553</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://raw.githubusercontent.com/jasoncwarner/mondo-releases/main/Mond-0.9.14.zip" length="11168402" type="application/octet-stream" sparkle:edSignature="pjXO6IZZYOS1JO4qSrcI2GpfuTT2TOgvBgK+PU/Pc4nVIhFjkvREv10QWVxuy/0fPCd5YaH1I06cKG36pNi+Cw=="/>
-        </item>
-        <item>
-            <title>0.9.13</title>
-            <pubDate>Thu, 26 Nov 2026 12:12:24 -0700</pubDate>
-            <sparkle:version>541</sparkle:version>
-            <sparkle:shortVersionString>0.9.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/jasoncwarner/mondo-releases/main/Mond-0.9.13.zip" length="11056685" type="application/octet-stream" sparkle:edSignature="3t84yP2rb8cvNpGx5Fg68rzprXNPGmXzNpDYk9Wi/chpuAlQA0ELmfWez5fPxFwSwb1SwlWgkx/uAGRpLgGjAA=="/>
         </item>
     </channel>
 </rss>
